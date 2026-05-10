@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "D:\\anaconda3\\envs\\agent\\python.exe",
+      "args": ["weather_server.py"],
+      "transport": "stdio"
+    },
+    "write": {
+      "command": "D:\\anaconda3\\envs\\agent\\python.exe",
+      "args": ["write_server.py"],
+      "transport": "stdio"
+    }
+  }
+}

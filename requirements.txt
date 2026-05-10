@@ -1,0 +1,12 @@
+mcp
+httpx
+python-dotenv
+langgraph
+langchain-community
+langchain-openai
+langchain_mcp_adapters
+langchain-core
+fastapi
+uvicorn
+streamlit
+requests
